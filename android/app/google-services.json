@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "503709796263",
+    "project_id": "iq-arena-b7804",
+    "storage_bucket": "iq-arena-b7804.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:503709796263:android:5c0cf1d9ffaf56131e9882",
+        "android_client_info": {
+          "package_name": "com.iqarena.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "503709796263-veeib7kv7525rgn48rue86uo3icb2637.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.iqarena.app",
+            "certificate_hash": "0adb076af5ceedc73777ac7766614c2aec86d569"
+          }
+        },
+        {
+          "client_id": "503709796263-05roa973atk4o9pv0qr6epluk4o3lshn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFNtd914KGejReBYXIbJoY9gA--YtNPx0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "503709796263-05roa973atk4o9pv0qr6epluk4o3lshn.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

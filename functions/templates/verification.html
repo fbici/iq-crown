@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vérification de votre email</title>
+</head>
+<body style="margin:0;padding:0;background:#0b0b16;font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#0b0b16;padding:24px 0;">
+<tr><td align="center">
+<table role="presentation" width="600" cellpadding="0" cellspacing="0" style="max-width:600px;width:100%;background:#14142b;border-radius:16px;overflow:hidden;border:1px solid #2a2a4a;">
+
+<!-- Header -->
+<tr><td style="background:linear-gradient(135deg,#1a1a36 0%,#0f0f22 100%);padding:32px 40px;text-align:center;border-bottom:2px solid #ffd700;">
+  {{LOGO_BLOCK}}
+  <div style="color:#ffd700;font-size:26px;font-weight:800;letter-spacing:3px;margin-top:8px;">IQ CROWN</div>
+  <div style="color:#8a8ab0;font-size:12px;letter-spacing:2px;text-transform:uppercase;margin-top:4px;">Le jeu qui fait briller votre intelligence</div>
+</td></tr>
+
+<!-- Body -->
+<tr><td style="padding:36px 40px;">
+  <h1 style="color:#f1f5f9;font-size:22px;font-weight:700;margin:0 0 16px;">Vérifiez votre adresse email</h1>
+  <p style="color:#a0a0c0;font-size:15px;line-height:1.6;margin:0 0 8px;">Bonjour <strong style="color:#f1f5f9;">{{NAME}}</strong>,</p>
+  <p style="color:#a0a0c0;font-size:15px;line-height:1.6;margin:0 0 24px;">
+    Saisissez le code ci-dessous dans l'application pour confirmer votre adresse email et activer votre compte.
+  </p>
+
+  <!-- Code -->
+  <table role="presentation" cellpadding="0" cellspacing="0" width="100%" style="margin:0 0 24px;">
+  <tr><td align="center" style="background:#0b0b16;border:2px dashed #ffd700;border-radius:12px;padding:24px;">
+    <div style="color:#8a8ab0;font-size:11px;text-transform:uppercase;letter-spacing:2px;margin-bottom:8px;">Votre code de vérification</div>
+    <div style="color:#ffd700;font-size:44px;font-weight:800;letter-spacing:12px;font-family:'Courier New',monospace;">{{CODE}}</div>
+  </td></tr>
+  </table>
+
+  <p style="color:#a0a0c0;font-size:13px;line-height:1.6;margin:0 0 8px;">
+    ⏳ Ce code expire dans <strong style="color:#ffd700;">{{EXPIRES_MINUTES}} minutes</strong>.
+  </p>
+  <p style="color:#6a6a90;font-size:13px;line-height:1.6;margin:0;">
+    Si vous n'avez pas demandé cette vérification, ignorez cet email.
+  </p>
+</td></tr>
+
+<!-- Footer -->
+<tr><td style="background:#0f0f22;padding:20px 40px;text-align:center;border-top:1px solid #2a2a4a;">
+  <div style="color:#5a5a80;font-size:12px;">© 2026 IQ Crown — Tous droits réservés</div>
+  <div style="color:#3a3a60;font-size:11px;margin-top:4px;">Cet email a été envoyé automatiquement, merci de ne pas y répondre.</div>
+</td></tr>
+
+</table>
+</td></tr>
+</table>
+</body>
+</html>

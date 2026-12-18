@@ -1,0 +1,186 @@
+import '../../../../models/question_model.dart';
+
+final List<QuestionModel> cameroonSportQuestions = [
+  QuestionModel(
+    id: 'cameroon_sport_01',
+    category: 'cameroon_sport',
+    text: "Quel sport est le plus populaire au Cameroun après le football ?",
+    options: [
+      "Le basketball",
+      "L'athlétisme",
+      "Le handball",
+      "La boxe"
+    ],
+    correctIndex: 1,
+    explanation: "L'athlétisme est le deuxième sport le plus populaire au Cameroun, avec de nombreux champions olympiques.",
+    difficulty: 1,
+    continentId: 'africa',
+    countryId: 'cameroon',
+  ),
+  QuestionModel(
+    id: 'cameroon_sport_02',
+    category: 'cameroon_sport',
+    text: "Quelle athlète camerounaise a remporté l'or olympique au triple saut en 2000 ?",
+    options: [
+      "Françoise Mbango Etone",
+      "Caroline Mbata",
+      "Mireille Nguenso",
+      "Pierre Womé"
+    ],
+    correctIndex: 0,
+    explanation: "Françoise Mbango Etone a remporté l'or olympique au triple saut à Sydney 2000.",
+    difficulty: 2,
+    continentId: 'africa',
+    countryId: 'cameroon',
+  ),
+  QuestionModel(
+    id: 'cameroon_sport_03',
+    category: 'cameroon_sport',
+    text: "Combien de médailles d'or olympiques le Cameroun a-t-il remporté au total ?",
+    options: ['1', '2', '3', '4'],
+    correctIndex: 2,
+    explanation: "Le Cameroun a remporté 3 médailles d'or olympiques : Marc Mbarga (boxing 1984), Françoise Mbango (2000, 2008).",
+    difficulty: 3,
+    continentId: 'africa',
+    countryId: 'cameroon',
+  ),
+  QuestionModel(
+    id: 'cameroon_sport_04',
+    category: 'cameroon_sport',
+    text: "Quel boxeur camerounais a remporté la médaille d'or aux Jeux olympiques de 1984 à Los Angeles ?",
+    options: [
+      "Joseph M'Bida",
+      "Martin Ndongo",
+      "Mbarga Atangana",
+      "Bekombo Priso"
+    ],
+    correctIndex: 2,
+    explanation: "Mbarga Atangana a remporté l'or olympique en boxe aux Jeux de Los Angeles en 1984.",
+    difficulty: 2,
+    continentId: 'africa',
+    countryId: 'cameroon',
+  ),
+  QuestionModel(
+    id: 'cameroon_sport_05',
+    category: 'cameroon_sport',
+    text: "Dans quel sport le Cameroun a-t-il remporté une médaille au championnat du monde ?",
+    options: [
+      "Le karaté",
+      "L'escrime",
+      "La lutte",
+      "Le judo"
+    ],
+    correctIndex: 0,
+    explanation: "Des athlètes camerounais ont remporté des médailles aux championnats du monde de karaté.",
+    difficulty: 2,
+    continentId: 'africa',
+    countryId: 'cameroon',
+  ),
+  QuestionModel(
+    id: 'cameroon_sport_06',
+    category: 'cameroon_sport',
+    text: "Quelle est la plus grande compétition sportive nationale au Cameroun ?",
+    options: [
+      "La Coupe du Président",
+      "La Super Ligue",
+      "Le Tournoi Interclubs",
+      "La Coupe de la Ligue"
+    ],
+    correctIndex: 0,
+    explanation: "La Coupe du Président est la compétition de football nationale la plus prestigieuse du Cameroun.",
+    difficulty: 2,
+    continentId: 'africa',
+    countryId: 'cameroon',
+  ),
+  QuestionModel(
+    id: 'cameroon_sport_07',
+    category: 'cameroon_sport',
+    text: "Quel athlète camerounain a été champion du monde de course de demi-fond ?",
+    options: [
+      "Jean-Jacques Ndolou",
+      "Pascal Mando",
+      "Albert Mengue",
+      "Marcelin Gando"
+    ],
+    correctIndex: 2,
+    explanation: "Albert Mengue a été champion du monde du 800m, illustrant l'excellence de l'athlétisme camerounais.",
+    difficulty: 3,
+    continentId: 'africa',
+    countryId: 'cameroon',
+  ),
+  QuestionModel(
+    id: 'cameroon_sport_08',
+    category: 'cameroon_sport',
+    text: "Quel sport collectif gagne en popularité chez les jeunes camerounais urbains ?",
+    options: [
+      "Le rugby",
+      "Le basketball",
+      "Le handball",
+      "Le volley-ball"
+    ],
+    correctIndex: 1,
+    explanation: "Le basketball est en pleine expansion chez les jeunes camerounais, notamment dans les grandes villes.",
+    difficulty: 1,
+    continentId: 'africa',
+    countryId: 'cameroon',
+  ),
+  QuestionModel(
+    id: 'cameroon_sport_09',
+    category: 'cameroon_sport',
+    text: "En quelle année le Cameroun a-t-il organisé la Coupe d'Afrique des Nations de football ?",
+    options: ['2000', '2016', '2019', '2021'],
+    correctIndex: 3,
+    explanation: "Le Cameroun a organisé la CAN 2021, décalée à cause de la pandémie, remportée par le Sénégal.",
+    difficulty: 1,
+    continentId: 'africa',
+    countryId: 'cameroon',
+  ),
+  QuestionModel(
+    id: 'cameroon_sport_10',
+    category: 'cameroon_sport',
+    text: "Quel stade de Yaoundé a été modernisé pour accueillir la CAN 2021 ?",
+    options: [
+      "Stade de la Réunification",
+      "Stade Japoma",
+      "Stade Omnisports",
+      "Stade de Bafoussam"
+    ],
+    correctIndex: 2,
+    explanation: "Le Stade Omnisports de Yaoundé a été entièrement rénové pour la CAN 2021, avec une capacité de 60 000 places.",
+    difficulty: 2,
+    continentId: 'africa',
+    countryId: 'cameroon',
+  ),
+  QuestionModel(
+    id: 'cameroon_sport_11',
+    category: 'cameroon_sport',
+    text: "Quel est le surnom de l'équipe nationale de basket-ball du Cameroun ?",
+    options: [
+      "Les Lions",
+      "Les Indomptables",
+      "Les Étoiles",
+      "Les Léopards"
+    ],
+    correctIndex: 0,
+    explanation: "L'équipe nationale de basket-ball est surnommée 'Les Lions de l'Atlas'.",
+    difficulty: 3,
+    continentId: 'africa',
+    countryId: 'cameroon',
+  ),
+  QuestionModel(
+    id: 'cameroon_sport_12',
+    category: 'cameroon_sport',
+    text: "Quel sport traditionnel est pratiqué lors des fêtes au nord du Cameroun ?",
+    options: [
+      "La course de chameaux",
+      "La lutte traditionnelle",
+      "L'escrime au sabre",
+      "Le tir à l'arc"
+    ],
+    correctIndex: 1,
+    explanation: "La lutte traditionnelle est un sport très populaire lors des cérémonies et fêtes dans le nord du Cameroun.",
+    difficulty: 1,
+    continentId: 'africa',
+    countryId: 'cameroon',
+  ),
+];
